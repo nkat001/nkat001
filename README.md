@@ -3,7 +3,7 @@
 ### 👩🏻‍💻 &nbsp;About Me
 
 💡 &nbsp;I’m passionate about building user-centred, impactful software across web, research, and AI domains.\
-🎓 &nbsp;I'm a final-year Software Engineering (Honours) student at Monash University, Australia.\
+🎓 &nbsp;I'm a graduate Software Engineering (Honours) student at Monash University, Australia.\
 🌱 &nbsp;Currently learning more about scalable systems, digital trust, and real-world AI applications.\
 🧠 &nbsp;I've worked on visual analytics for energy control rooms and built tools for medical imaging workflows.\
 💬 &nbsp;Happy to chat about software, research, career pivots, or just fun side projects!\
