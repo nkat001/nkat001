@@ -8,7 +8,7 @@
 🧠 &nbsp;I've worked on visual analytics for energy control rooms and built tools for medical imaging workflows.\
 💬 &nbsp;Happy to chat about software, research, career pivots, or just fun side projects!\
 ✉️ &nbsp;Reach me at netharaathukorala10@gmail.com — I’ll try to reply as soon as I can.\
-📄 &nbsp;Feel free to connect on [LinkedIn](https://www.linkedin.com/in/nethara-athukorala/)!
+📄 &nbsp;Feel free to connect on [LinkedIn]([https://www.linkedin.com/in/nethara-athukorala/](https://github.com/nkat001))!
 
 <img alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right"/>
 
