@@ -71,7 +71,7 @@
 
 - **IEEE VIS 2025 Paper – Perspectiva**  
   *Co-authored a peer-reviewed paper on participatory systems modelling with researchers from the Perspectiva PhD project.*  
-  📄 *(Accepted, in press)*
+  📄 [DOI: 10.1109/VIS60296.2025.00028](https://ieeexplore.ieee.org/document/11298909)
 
 ---
 
