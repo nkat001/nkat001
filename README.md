@@ -1,4 +1,4 @@
-# Hi there! I'm Nethara Athukorala 👋
+# Hi there! I'm Nethara 👋
 
 ### 👩🏻‍💻 &nbsp;About Me
 
